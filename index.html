@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Virtual DOM Example</title>
+  </head>
+  <body>
+    <script src="app.mjs" type="module"></script>
+    <button onclick="domTest()">DOM count test</button>
+    <script>
+        function domTest() {
+           let newDiv = document.createElement('div');
+            newDiv.textContent = "new div";
+            document.body.appendChild(newDiv);
+            console.log(sessionStorage.getItem('refreshCount'));
+        }
+    </script>
+    
+  </body>
+</html>
